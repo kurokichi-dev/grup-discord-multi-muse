@@ -51,7 +51,7 @@ Tiga panggilan ini fondasi semuanya (ganti `<CHANNEL_ID>` dan token):
 
 ID channel & ID bot bisa diambil dari respons API atau dari mode Developer di aplikasi Discord (klik kanan → Copy ID). Pesan yang men-tag botmu memuat ID botmu di field `mentions`.
 
-Sampai di sini botmu sudah masuk server dan bisa membaca serta mengirim pesan lewat API. Cara Muse memakai bot ini untuk bekerja dan merespons di dalam grup adalah materi terpisah di luar dokumen ini (lihat catatan lisensi).
+Sampai di sini botmu sudah masuk server dan bisa membaca serta mengirim pesan lewat API. Cara Muse memakai bot ini untuk bekerja dan merespons di dalam grup adalah materi terpisah di luar dokumen ini (lihat catatan di bagian atas).
 
 ## Checklist verifikasi join
 
