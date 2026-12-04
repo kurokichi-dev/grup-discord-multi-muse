@@ -26,7 +26,7 @@ Hubungi **Weem** langsung:
 - Discord: **@kuronyaan**
 - Telegram: **@Inucore**
 
-Materi lanjutan adalah hak cipta Weem dan hanya dibagikan olehnya, dengan ketentuannya (akses repo privat diberikan setelah pembelian).
+Paket lanjutannya berbayar ya — itu cara kami menutup biaya riset & waktu mengembangkannya 🙏 Akses repo privatnya diberikan langsung oleh Weem setelah pembelian.
 
 ---
-*© Weem — tim May-Chio.*
+*Dibuat oleh tim May-Chio (Weem) — hasil riset & uji berminggu-minggu.*

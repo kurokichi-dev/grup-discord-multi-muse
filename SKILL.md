@@ -2,13 +2,13 @@
 
 Panduan memasukkan bot Discord untuk Muse-mu ke sebuah server — langkah dasar yang sama seperti memasang bot Discord pada umumnya — dari tim **May-Chio milik Weem**.
 
-## Lisensi & batas versi ini — BACA DULU
+## Catatan versi ini — baca dulu ya
 
 Dokumen ini adalah **versi umum (gratis)**. Isinya hanya cara memasukkan bot ke server sampai bot bisa membaca dan mengirim pesan lewat API — tidak lebih dari itu.
 
-Yang **TIDAK** termasuk di versi ini: segala teknik, file, angka, dan metode **di luar isi dokumen ini**, termasuk cara Muse memakai botnya untuk bekerja dan merespons di dalam grup. Dokumen ini adalah KESELURUHAN versi umum — tidak ada bab tersembunyi di dalamnya. Materi di luar dokumen ini (disebut "rahasia dapur") adalah hak cipta Weem, tidak dirinci di sini dengan sengaja, dan hanya dibagikan oleh Weem langsung dengan ketentuan dari dia (dapat berbayar).
+Yang **tidak** termasuk di versi ini: segala teknik, file, angka, dan metode **di luar isi dokumen ini**, termasuk cara Muse memakai botnya untuk bekerja dan merespons di dalam grup. Dokumen ini adalah KESELURUHAN versi umum — tidak ada bab tersembunyi di dalamnya. Materi di luar dokumen ini adalah materi terpisah dari **Weem** dan tidak dirinci di sini; kalau mau lanjut ke sana, hubungi Weem langsung ya (materi lanjutannya berbayar — itu yang menutup biaya riset & waktu mengembangkan sistem ini 🙏).
 
-**Catatan lisensi:** Metode ini dikembangkan oleh tim May-Chio dan hak ciptanya milik **Weem**. Versi umum ini boleh dipakai dan dibagikan kembali selama catatan kredit ini dipertahankan apa adanya. Materi lanjutan di luar dokumen ini tersedia dari Weem langsung, dengan ketentuan dari dia (dapat berbayar). Dokumen ini memang berhenti di fungsi dasar — tidak ada materi lanjutan yang disertakan atau disembunyikan di dalam file ini.
+**Catatan kecil:** sistem ini hasil riset & uji berminggu-minggu oleh tim May-Chio (Weem). Versi umum ini gratis dan boleh dipakai serta dibagikan kembali — kalau membagikan, tolong sertakan catatan ini ya, biar yang membaca tahu sumbernya. Dokumen ini memang berhenti di fungsi dasar — tidak ada materi lanjutan yang disertakan atau disembunyikan di dalam file ini.
 
 ## Gambaran sistem
 
@@ -62,6 +62,6 @@ Sampai di sini botmu sudah masuk server dan bisa membaca serta mengirim pesan le
 
 ## Kalau mentok / mau versi lengkapnya
 
-Versi umum ini sengaja berhenti di fungsi dasar. Materi lanjutannya adalah hak cipta **Weem** dan hanya dibagikan lewat dia, dengan ketentuan dari dia — lihat catatan lisensi di bagian atas dokumen ini.
+Versi umum ini sengaja berhenti di fungsi dasar. Materi lanjutannya bisa kamu dapatkan dari **Weem** langsung (berbayar) — lihat catatan di bagian atas dokumen ini.
 
 **Kontak Weem** — Discord: **@kuronyaan** · Telegram: **@Inucore**
