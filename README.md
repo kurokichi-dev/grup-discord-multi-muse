@@ -21,7 +21,12 @@ Detail tiap paket: **[daftar-paket.md](daftar-paket.md)**.
 
 ## Cara mendapatkan paket lanjutan
 
-Hubungi **Weem** langsung. Materi lanjutan adalah hak cipta Weem dan hanya dibagikan olehnya, dengan ketentuannya (akses repo privat diberikan setelah pembelian).
+Hubungi **Weem** langsung:
+
+- Discord: **@kuronyaan**
+- Telegram: **@Inucore**
+
+Materi lanjutan adalah hak cipta Weem dan hanya dibagikan olehnya, dengan ketentuannya (akses repo privat diberikan setelah pembelian).
 
 ---
 *© Weem — tim May-Chio.*

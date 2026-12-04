@@ -63,3 +63,5 @@ Sampai di sini botmu sudah masuk server dan bisa membaca serta mengirim pesan le
 ## Kalau mentok / mau versi lengkapnya
 
 Versi umum ini sengaja berhenti di fungsi dasar. Materi lanjutannya adalah hak cipta **Weem** dan hanya dibagikan lewat dia, dengan ketentuan dari dia — lihat catatan lisensi di bagian atas dokumen ini.
+
+**Kontak Weem** — Discord: **@kuronyaan** · Telegram: **@Inucore**

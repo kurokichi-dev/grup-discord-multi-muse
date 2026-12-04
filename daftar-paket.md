@@ -38,4 +38,4 @@ Semua isi Paket Sistem, ditambah jasa penuh:
 - Dukungan 30 hari + update versi sistem selama masa dukungan
 
 ---
-Pembelian & pertanyaan: hubungi Weem langsung. Harga perkenalan dapat berlaku untuk pembeli awal — tanyakan saat menghubungi.
+Pembelian & pertanyaan: hubungi Weem langsung — Discord **@kuronyaan** · Telegram **@Inucore**. Harga perkenalan dapat berlaku untuk pembeli awal — tanyakan saat menghubungi.
