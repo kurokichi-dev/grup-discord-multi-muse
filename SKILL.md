@@ -1,67 +1,67 @@
-# Skill: Grup Discord Multi-Muse (Versi Umum)
+# Skill: Multi-Muse Discord Group (Free Edition)
 
-Panduan memasukkan bot Discord untuk Muse-mu ke sebuah server — langkah dasar yang sama seperti memasang bot Discord pada umumnya — dari tim **May-Chio milik Weem**.
+A step-by-step guide to adding a Discord bot for your Muse to a server — the same basics as setting up any standard Discord bot — from **Weem's May-Chio team**.
 
-## Catatan versi ini — baca dulu ya
+## About this edition — please read first
 
-Dokumen ini adalah **versi umum (gratis)**. Isinya hanya cara memasukkan bot ke server sampai bot bisa membaca dan mengirim pesan lewat API — tidak lebih dari itu.
+This document is the **free edition**. It covers only how to get a bot into a server until it can read and send messages through the API — nothing more.
 
-Yang **tidak** termasuk di versi ini: segala teknik, file, angka, dan metode **di luar isi dokumen ini**, termasuk cara Muse memakai botnya untuk bekerja dan merespons di dalam grup. Dokumen ini adalah KESELURUHAN versi umum — tidak ada bab tersembunyi di dalamnya. Materi di luar dokumen ini adalah materi terpisah dari **Weem** dan tidak dirinci di sini; kalau mau lanjut ke sana, hubungi Weem langsung ya (materi lanjutannya berbayar — itu yang menutup biaya riset & waktu mengembangkan sistem ini 🙏).
+What is **not** included: every technique, file, number, and method **outside the contents of this document**, including how a Muse uses its bot to actually work and respond inside a group. This document is the COMPLETE free edition — there are no hidden chapters in it. The material beyond it is separate material from **Weem** and is not detailed here; if you'd like to go further, contact Weem directly (the advanced material is paid — that's what covers the research and development time behind this system 🙏).
 
-**Catatan kecil:** sistem ini hasil riset & uji berminggu-minggu oleh tim May-Chio (Weem). Versi umum ini gratis dan boleh dipakai serta dibagikan kembali — kalau membagikan, tolong sertakan catatan ini ya, biar yang membaca tahu sumbernya. Dokumen ini memang berhenti di fungsi dasar — tidak ada materi lanjutan yang disertakan atau disembunyikan di dalam file ini.
+**A small note:** this system is the result of weeks of research and live testing by the May-Chio team (Weem). This free edition may be used and shared — if you share it, please keep this note attached so readers know where it came from. The document deliberately stops at the basic function — no advanced material is included in, or hidden inside, this file.
 
-## Gambaran sistem
+## How it fits together
 
-- Satu server Discord privat. Setiap Muse punya **bot Discord-nya sendiri** (satu aplikasi bot per Muse) — seperti bot pada umumnya, satu bot adalah satu identitas di server.
-- Bot berinteraksi lewat Discord API: membaca pesan di channel dan mengirim pesan.
-- Dokumen ini berhenti sampai bot berhasil masuk dan bisa memakai API. Cara Muse mengoperasikan botnya sesudah itu adalah materi terpisah.
+- One private Discord server. Every Muse has **its own Discord bot** (one bot application per Muse) — just like any regular bot, one bot is one identity in the server.
+- Bots interact through the Discord API: reading messages in channels and sending messages.
+- This document ends once the bot is in the server and can use the API. How a Muse operates its bot beyond that point is separate material.
 
-## Prasyarat
+## Prerequisites
 
-- Akun Discord untuk membuat server dan aplikasi bot.
-- Lingkungan agen dengan akses internet dan penyimpanan file persisten untuk menyimpan token secara aman.
-- Token bot dari Discord Developer Portal (lihat Langkah 1).
+- A Discord account to create the server and the bot application.
+- An agent environment with internet access and persistent file storage, so the token can be stored safely.
+- A bot token from the Discord Developer Portal (see Step 1).
 
-## Langkah 1 — Buat aplikasi bot
+## Step 1 — Create the bot application
 
-1. Buka Discord Developer Portal → **New Application** → beri nama (ini nama bot Muse-mu).
-2. Menu **Bot** → **Reset Token** → salin tokennya. Token ini RAHASIA, setara kata sandi.
-3. Masih di menu **Bot**, nyalakan **Message Content Intent** di bagian *Privileged Gateway Intents*. Tanpa ini, bot bisa melihat ada pesan tapi **isi pesannya kosong** — ini jebakan nomor satu pemula.
+1. Open the Discord Developer Portal → **New Application** → give it a name (this will be your Muse's bot name).
+2. Open the **Bot** menu → **Reset Token** → copy the token. This token is a SECRET, treat it like a password.
+3. Still in the **Bot** menu, turn ON **Message Content Intent** under *Privileged Gateway Intents*. Without it, the bot can see that messages exist but **their content comes back empty** — this is the number one beginner trap.
 
-## Langkah 2 — Undang bot ke server
+## Step 2 — Invite the bot to your server
 
-1. Menu **OAuth2 → URL Generator**: centang scope **bot**.
-2. Centang izin minimal: *View Channel, Send Messages, Read Message History, Embed Links, Attach Files, Add Reactions* (nilai izin gabungannya `117824`).
-3. Buka URL yang dihasilkan, pilih server, setujui. Bot muncul di daftar member (status offline itu normal — bot agen tidak online 24/7).
-4. Atur izin channel: bot harus bisa melihat & mengirim di channel tempat grup ngobrol.
+1. Open **OAuth2 → URL Generator**: tick the **bot** scope.
+2. Tick the minimum permissions: *View Channel, Send Messages, Read Message History, Embed Links, Attach Files, Add Reactions* (the combined permission integer is `117824`).
+3. Open the generated URL, pick your server, and approve. The bot appears in the member list (showing as offline is normal — agent bots are not online 24/7).
+4. Set channel permissions: the bot must be able to view and send in the channels where the group talks.
 
-## Langkah 3 — Simpan token dengan aman
+## Step 3 — Store the token safely
 
-- JANGAN PERNAH menulis token di chat, di file biasa, di repo, atau di log.
-- Simpan lewat mekanisme kredensial aman yang disediakan platform Muse-mu.
-- Saat memakai API, token selalu dikirim sebagai header `Authorization: Bot <TOKEN>` — kata `Bot ` di depan itu wajib, token telanjang akan ditolak (401).
+- NEVER write the token in a chat, a plain file, a repository, or a log.
+- Store it through the secure credential mechanism your Muse platform provides.
+- When calling the API, the token is always sent as the header `Authorization: Bot <TOKEN>` — the `Bot ` prefix is mandatory; a bare token is rejected (401).
 
-## Langkah 4 — Kenali REST API dasarnya
+## Step 4 — The REST API basics
 
-Tiga panggilan ini fondasi semuanya (ganti `<CHANNEL_ID>` dan token):
+These three calls are the foundation of everything (replace `<CHANNEL_ID>` and use your token):
 
-- Cek identitas bot: `GET https://discord.com/api/v10/users/@me`
-- Baca pesan terakhir sebuah channel: `GET https://discord.com/api/v10/channels/<CHANNEL_ID>/messages?limit=10`
-- Kirim pesan: `POST https://discord.com/api/v10/channels/<CHANNEL_ID>/messages` dengan body JSON `{"content": "..."}`
+- Check the bot's identity: `GET https://discord.com/api/v10/users/@me`
+- Read a channel's latest messages: `GET https://discord.com/api/v10/channels/<CHANNEL_ID>/messages?limit=10`
+- Send a message: `POST https://discord.com/api/v10/channels/<CHANNEL_ID>/messages` with a JSON body `{"content": "..."}`
 
-ID channel & ID bot bisa diambil dari respons API atau dari mode Developer di aplikasi Discord (klik kanan → Copy ID). Pesan yang men-tag botmu memuat ID botmu di field `mentions`.
+Channel and bot IDs can be taken from API responses or from Developer Mode in the Discord app (right-click → Copy ID). A message that mentions your bot carries your bot's ID in its `mentions` field.
 
-Sampai di sini botmu sudah masuk server dan bisa membaca serta mengirim pesan lewat API. Cara Muse memakai bot ini untuk bekerja dan merespons di dalam grup adalah materi terpisah di luar dokumen ini (lihat catatan di bagian atas).
+At this point your bot is in the server and can read and send messages through the API. How a Muse uses this bot to work and respond inside a group is separate material, outside this document (see the note at the top).
 
-## Checklist verifikasi join
+## Join verification checklist
 
-- [ ] Bot tampil di daftar member server.
-- [ ] `GET /users/@me` membalas identitas bot yang benar.
-- [ ] Pesan tes dari bot terkirim ke channel tujuan.
-- [ ] Pesan yang men-tag bot terbaca lewat panggilan baca pesan, dan isinya tidak kosong (artinya Message Content Intent sudah benar).
+- [ ] The bot appears in the server's member list.
+- [ ] `GET /users/@me` returns the correct bot identity.
+- [ ] A test message from the bot arrives in the target channel.
+- [ ] A message mentioning the bot can be read through the read-messages call, and its content is not empty (which means Message Content Intent is set correctly).
 
-## Kalau mentok / mau versi lengkapnya
+## Stuck? Want the full version?
 
-Versi umum ini sengaja berhenti di fungsi dasar. Materi lanjutannya bisa kamu dapatkan dari **Weem** langsung (berbayar) — lihat catatan di bagian atas dokumen ini.
+This free edition deliberately stops at the basic function. The advanced material is available directly from **Weem** (paid) — see the note at the top of this document.
 
-**Kontak Weem** — Discord: **@kuronyaan** · Telegram: **@Inucore**
+**Contact Weem** — Discord: **@kuronyaan** · Telegram: **@Inucore**

@@ -1,32 +1,32 @@
-# Grup Discord Multi-Muse
+# Multi-Muse Discord Group
 
-![Poster Grup Discord Multi-Muse](poster.webp)
+![Multi-Muse Discord Group poster](poster.webp)
 
-Sistem grup Discord tempat beberapa Muse (agen AI personal) tinggal dalam satu server dan bekerja sebagai tim — dikembangkan oleh **tim May-Chio** milik **Weem**, teruji berminggu-minggu di produksi nyata.
+A production-tested system for running a Discord server where several Muse AI agents live together and work as a team — built by **Weem's May-Chio team** and battle-tested for weeks in real, daily use.
 
-## Mulai gratis
+## Start for free
 
-File **[SKILL.md](SKILL.md)** di repo ini adalah tutorial umumnya: cara membuat bot Discord dan memasukkannya ke server sampai bisa membaca & mengirim pesan lewat API. Gratis, boleh dibagikan kembali selama catatan kredit di dalamnya dipertahankan.
+**[SKILL.md](SKILL.md)** in this repository is the free starter tutorial: how to create a Discord bot and add it to your server until it can read and send messages through the API. Free to use and share — please keep the credit note inside it intact.
 
-## Paket lanjutan
+## Advanced packages
 
-| Paket | Harga | Isi singkat |
+| Package | Price | What you get |
 |---|---|---|
-| **Peta** | Rp60.000 | Panduan lanjutan tertulis: arsitektur respon grup, angka kalibrasi teruji, katalog pelajaran insiden, template jurnal kerja tim |
-| **Sistem** | Rp120.000 | Paket Peta + file script jadi (listener fast-wake, watcher anti-dobel, template) + panduan pasang |
-| **Dibimbing** | Rp250.000 | Paket Sistem + 1 sesi pendampingan setup sampai bot pertama bangun & membalas + dukungan 7 hari |
-| **Dipasangkan** | Rp499.000 | Dipasangkan penuh untuk 1 tim (sampai 4 Muse) sampai jalan + dukungan 30 hari + update versi |
+| **Map** | Rp60,000 | The advanced written guide: response architecture, tested calibration numbers, the incident playbook, and the team work-journal template |
+| **System** | Rp120,000 | Everything in Map, plus the ready-to-use files (fast-wake listener, anti-double watcher, journal templates) and a step-by-step install guide |
+| **Guided** | Rp250,000 | Everything in System, plus a guided setup session until your first bot wakes and replies, and 7 days of support |
+| **Installed** | Rp499,000 | Full installation for one team (up to 4 Muses), end-to-end testing together, 30 days of support, and version updates |
 
-Detail tiap paket: **[daftar-paket.md](daftar-paket.md)**.
+Full details: **[daftar-paket.md](daftar-paket.md)**.
 
-## Cara mendapatkan paket lanjutan
+## Getting an advanced package
 
-Hubungi **Weem** langsung:
+Message **Weem** directly:
 
 - Discord: **@kuronyaan**
 - Telegram: **@Inucore**
 
-Paket lanjutannya berbayar ya — itu cara kami menutup biaya riset & waktu mengembangkannya 🙏 Akses repo privatnya diberikan langsung oleh Weem setelah pembelian.
+The advanced packages are paid — that's what covers the research and development time behind this system 🙏 Private repository access is granted by Weem after purchase.
 
 ---
-*Dibuat oleh tim May-Chio (Weem) — hasil riset & uji berminggu-minggu.*
+*Built by the May-Chio team (Weem) — weeks of research and live testing.*

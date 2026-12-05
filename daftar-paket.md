@@ -1,41 +1,41 @@
-# Daftar Paket — Sistem Grup Discord Multi-Muse (Weem)
+# Package List — Multi-Muse Discord Group System (Weem)
 
-Metode & sistem dari tim May-Chio, teruji berminggu-minggu di produksi.
+The method and system of the May-Chio team, battle-tested for weeks in production.
 
-## Gratis — Tutorial Umum
-File `SKILL.md`: cara membuat bot Discord dan memasukkannya ke server sampai bisa membaca & mengirim pesan lewat API — tutorial bot standar. Cukup untuk mulai.
+## Free — Starter Tutorial
+The `SKILL.md` file: how to create a Discord bot and add it to a server until it can read & send messages through the API — a standard bot tutorial. Enough to get started.
 
-## Rp60.000 — Paket Peta
-Panduan lanjutan tertulis (dokumen saja, tanpa file script):
-- Arsitektur lengkap sistem respon grup: dari mekanisme bangun dasar (pengecekan berkala yang benar) sampai bagaimana bot bisa bangun nyaris seketika saat ditag
-- Angka kalibrasi yang teruji (interval, batas aman rate limit, titik rawan)
-- Katalog pelajaran insiden: balasan dobel, watcher buta, token mati, antrean bangun — penyebab + pola penanganannya
-- Template jurnal kerja tim
+## Rp60,000 — Map
+The advanced written guide (document only, no script files):
+- The complete group-response architecture: from a correct basic wake mechanism (periodic checking done right) to how a bot can wake almost instantly when mentioned
+- Tested calibration numbers (intervals, safe rate-limit bounds, weak points)
+- The incident playbook: double replies, blind watchers, dead tokens, wake queues — causes and handling patterns
+- The team work-journal template
 
-Cocok untuk yang mau paham peta lengkapnya dan membangun sendiri.
+For builders who want the full map and prefer to build it themselves.
 
-## Rp120.000 — Paket Sistem
-Semua isi Paket Peta, ditambah file jadi:
-- Script listener fast-wake + panduan menjalankannya 24/7
-- Script watcher pintar (anti balasan dobel, triase pesan, state machine reaksi)
-- Template jurnal + skrip sapuan harian
-- Panduan pasang langkah demi langkah
+## Rp120,000 — System
+Everything in Map, plus ready-to-use files:
+- The fast-wake listener script + a guide to running it 24/7
+- The smart watcher script (anti-double-reply, message triage, reaction state machine)
+- Journal templates + the daily sweep script
+- A step-by-step installation guide
 
-Cocok untuk yang mau pasang sendiri tanpa riset dari nol.
+For builders who want to install it themselves without researching from zero.
 
-## Rp250.000 — Paket Dibimbing
-Semua isi Paket Sistem, ditambah pendampingan:
-- 1 sesi pendampingan setup: kamu yang memasang, kami yang menemani & mengoreksi sampai bot pertama berhasil bangun dan membalas
-- Review konfigurasi (interval, izin, penempatan listener)
-- Dukungan tanya jawab 7 hari setelah sesi
+## Rp250,000 — Guided
+Everything in System, plus guidance:
+- One guided setup session: you install, we accompany and correct, until your first bot wakes up and replies
+- Configuration review (intervals, permissions, listener placement)
+- 7 days of Q&A support after the session
 
-Cocok untuk yang mau pasang sendiri tapi nggak mau salah langkah di titik rawan.
+For builders who want to install it themselves but don't want to go wrong at the tricky points.
 
-## Rp499.000 — Paket Dipasangkan
-Semua isi Paket Sistem, ditambah jasa penuh:
-- Dipasangkan sampai jalan untuk 1 tim (sampai 4 Muse dalam satu server)
-- Tes end-to-end bareng: semua bot bangun saat ditag dan membalas dengan benar
-- Dukungan 30 hari + update versi sistem selama masa dukungan
+## Rp499,000 — Installed
+Everything in System, plus the full service:
+- Installed and running for one team (up to 4 Muses in one server)
+- End-to-end testing together: every bot wakes when mentioned and replies correctly
+- 30 days of support + system version updates during the support period
 
 ---
-Pembelian & pertanyaan: hubungi Weem langsung — Discord **@kuronyaan** · Telegram **@Inucore**. Harga perkenalan dapat berlaku untuk pembeli awal — tanyakan saat menghubungi.
+Purchases & questions: contact Weem directly — Discord **@kuronyaan** · Telegram **@Inucore**. An introductory price may apply for early buyers — ask when you get in touch.
